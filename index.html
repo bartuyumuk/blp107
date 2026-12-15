@@ -1,130 +1,46 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bartu Yumuk | Kişisel Web Sitesi</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: white;
-            text-align: center;
-        }
-
-        header {
-            background: #1e293b;
-            padding: 25px;
-        }
-
-        header h2 {
-            color: #60a5fa;
-            font-size: 28px;
-        }
-
-        nav {
-            margin-top: 20px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 12px;
-        }
-
-        .hero {
-            padding: 100px 20px;
-            background: linear-gradient(135deg, #1e3a8a, #0f172a);
-        }
-
-        .hero h1 {
-            font-size: 45px;
-            margin-bottom: 20px;
-        }
-
-        .hero p {
-            font-size: 20px;
-            color: #dbeafe;
-            margin-bottom: 30px;
-        }
-
-        button {
-            background: #3b82f6;
-            color: white;
-            border: none;
-            padding: 15px 30px;
-            border-radius: 10px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-
-        .about {
-            padding: 70px 20px;
-        }
-
-        .about h2 {
-            color: #60a5fa;
-            margin-bottom: 20px;
-        }
-
-        .about p {
-            max-width: 600px;
-            margin: auto;
-            line-height: 1.8;
-            color: #cbd5e1;
-        }
-
-        footer {
-            background: #1e293b;
-            padding: 25px;
-            color: #94a3b8;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bartu Yumuk — Kişisel Web Sitesi</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
+<body id="anasayfa">
+  <header class="ust-panel">
+    <div class="site-adi">BARTU YUMUK</div>
+    <nav class="menu">
+      <a href="#anasayfa">Ana Sayfa</a>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
 
-<body>
+  <section class="hero">
+    <h1>Merhaba, Ben Bartu!</h1>
+    <p>Kişisel web siteme hoş geldiniz.</p>
+    <a href="#hakkimda" class="buton">Beni Tanıyın</a>
+  </section>
 
-    <header>
-        <h2>BARTU YUMUK</h2>
-
-        <nav>
-            <a href="#anasayfa">Ana Sayfa</a>
-            <a href="#hakkimda">Hakkımda</a>
-        </nav>
-    </header>
-
-    <section class="hero" id="anasayfa">
-        <h1>Merhaba, Ben Bartu!</h1>
-
-        <p>Kişisel web siteme hoş geldiniz.</p>
-
-        <button onclick="document.getElementById('hakkimda').scrollIntoView({behavior:'smooth'})">
-            Beni Tanıyın
-        </button>
+  <main class="icerik">
+    <section id="hakkimda" class="kutu">
+      <h2>Hakkımda</h2>
+      <p>
+        Merhaba, ben Bartu Yumuk. İçerik yönetim sistemleri ve web geliştirme
+        alanlarıyla ilgileniyorum; bu siteyi kendi projelerimi ve çalışmalarımı
+        paylaşmak için hazırladım.
+      </p>
     </section>
 
-    <section class="about" id="hakkimda">
-        <h2>Hakkımda</h2>
-
-        <p>
-            Merhaba, ben Bartu Yumuk.
-            Kişisel web siteme hoş geldiniz.
-            Burada kendimle ilgili bilgileri,
-            ilgi alanlarımı ve çalışmalarımı
-            paylaşacağım.
-        </p>
+    <section id="iletisim" class="kutu">
+      <h2>İletişim</h2>
+      <p>E-posta: bartuyumuk@gmail.com</p>
+      <p>GitHub: github.com/bartuyumuk</p>
     </section>
+  </main>
 
-    <footer>
-        © 2026 Bartu Yumuk - Tüm Hakları Saklıdır.
-    </footer>
-
+  <footer class="alt-bilgi">
+    <p>© 2026 Bartu Yumuk. Tüm hakları saklıdır.</p>
+  </footer>
 </body>
 </html>

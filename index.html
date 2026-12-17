@@ -1,36 +1,156 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <title>Web Tasarımının Temelleri</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bartu Yumuk — Kişisel Web Sitesi</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <a href="#">&larr; Ana Sayfa</a>
+<body id="anasayfa">
+  <header class="ust-panel">
+    <div class="site-adi">BARTU YUMUK</div>
+    <nav class="menu">
+      <a href="#anasayfa">Ana Sayfa</a>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
 
-  <h1>Web Tasarımının Temelleri</h1>
+  <section class="hero">
+    <h1>Merhaba, Ben Bartu!</h1>
+    <p>Kişisel web siteme ve haftalık proje arşivime hoş geldiniz.</p>
 
-  <p><b>İnternet:</b> Tüm cihazların birbiriyle iletişim kurduğu küresel  ağıdır.</p>
+    <div class="hero-dosyalar">
+      <a href="#projeler" class="dosya-buton">Haftalık Projeleri Gör ↓</a>
+    </div>
+  </section>
 
-  <p><b>İntranet:</b>dünya genelindeki milyarlarca cihazın ortak iletişim protokolleri üzerinden birbirine bağlanarak veri ve bilgi paylaşmasını sağlayan küresel bilgisayar ağları ağıdır.</p>
+  <main class="icerik">
+    <section id="hakkimda" class="kutu">
+      <h2>Hakkımda</h2>
+      <p>
+        Bu site Bartu Yumuk tarafından Ders içi projeleri paylaşmak amacıyla hazırlanmıştır.
+      </p>
+    </section>
 
-  <p><b>IP:</b> Internet Protocol ifadesinin kısaltmasıdır, cihazların tanımlanması ve verilerin doğru yere gönderilmesini sağlayan adres.</p>
+    <section id="projeler" class="kutu">
+      <h2>Haftalık Projeler</h2>
+      <div class="proje-listesi">
 
-  <p><b>Domain:</b> IP adreslerinin akılda kalıcı alan adıdır.</p>
+        <article class="proje-kart">
+          <div class="hafta-etiket">2. Hafta</div>
+          <h3>Önemli Kelimeler</h3>
+          <a href="hafta2/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p><b>Host:</b> Hizmet/kaynak sağlayan cihaz veya sistemin kendisidir.</p>
+        <article class="proje-kart">
+          <div class="hafta-etiket">2. Hafta</div>
+          <h3>Taglar ve Etiketler</h3>
+          <a href="hafta2/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p><b>Server:</b> Cihazlara hizmet, veri veya kaynak sağlayan sistem.</p>
+                <article class="proje-kart">
+          <div class="hafta-etiket">3. Hafta</div>
+          <h3>Sayfalar arası Link Verme</h3>
+          <a href="hafta3/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p><b>Client:</b> Bir sunucudan veri veya hizmet isteyen cihaz ya da programdır.</p>
+                        <article class="proje-kart">
+          <div class="hafta-etiket">4. Hafta</div>
+          <h3>Kediler</h3>
+          <a href="hafta4/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p><b>HTTP:</b> HyperText Transfer Protocol. Web tarayıcısı ile sunucusunun birbiriyle iletişim kurmasını sağlayan sistem.</p>
+        <article class="proje-kart">
+          <div class="hafta-etiket">5. Hafta</div>
+          <h3>Eskişehir Tanıtım</h3>
+          <a href="hafta5/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p><b>FTP:</b> File Transfer Protocol. Dosya transferi yapmak için kullanılan protokoldür.</p>
+        <article class="proje-kart">
+          <div class="hafta-etiket">6. Hafta</div>
+          <h3>Söğüt Hava Durumu</h3>
+          <a href="hafta6/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p><b>Email:</b> İnternet üzerinden elektronik mesaj gönderip almaya yarayan bir sistemdir.</p>
+        <article class="proje-kart">
+          <div class="hafta-etiket">7. Hafta</div>
+          <h3>FIFA Dünya Kupası</h3>
+          <a href="hafta7/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p>Gönderimde <b>SMTP</b> (Simple Mail Transfer Protocol), alımında <b>IMAP</b> (Internet Message Access Protocol) ve <b>POP3</b> (Post Office Protocol version 3) kullanılır.</p>
+                <article class="proje-kart">
+          <div class="hafta-etiket">8. Hafta</div>
+          <h3>Bootstrap Portfolyo</h3>
+          <a href="hafta8/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
 
-  <p><b>WWW:</b> World Wide Web. İnternet üzerinde web sitelerine ve web sayfalarına erişim sağlayan sistem.</p>
+                <article class="proje-kart">
+          <div class="hafta-etiket">8. Hafta</div>
+          <h3>Bootstrap Nova Watch X1</h3>
+          <a href="hafta8,5/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                <article class="proje-kart">
+          <div class="hafta-etiket">9. Hafta</div>
+          <h3>Bootstrap Programlama Kulübü</h3>
+          <a href="hafta9/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                <article class="proje-kart">
+          <div class="hafta-etiket">9. Hafta</div>
+          <h3>Bootstrap Üniversite Rehberi</h3>
+          <a href="hafta9,5/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                <article class="proje-kart">
+          <div class="hafta-etiket">10. Hafta</div>
+          <h3>Isparta'nın Gülleri</h3>
+          <a href="hafta10/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                <article class="proje-kart">
+          <div class="hafta-etiket">10. Hafta</div>
+          <h3>Kahve Köşesi</h3>
+          <a href="hafta10,5/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                <article class="proje-kart">
+          <div class="hafta-etiket">10. Hafta</div>
+          <h3>Bootstrap Kahve Köşesi</h3>
+          <a href="hafta10,75/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                <article class="proje-kart">
+          <div class="hafta-etiket">12. Hafta</div>
+          <h3>jsquery ve Java Script Uygulaması 1</h3>
+          <a href="hafta12/kahve_kosesi/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                        <article class="proje-kart">
+          <div class="hafta-etiket">12. Hafta</div>
+          <h3>jsquery ve Java Script Uygulaması 2</h3>
+          <a href="hafta12/kahve_kosesi2/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+                        <article class="proje-kart">
+          <div class="hafta-etiket">12. Hafta</div>
+          <h3>jsquery ve Java Script Uygulaması 3</h3>
+          <a href="hafta12/kahve_kosesi3/index.html" class="proje-link">Projeyi Görüntüle →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="iletisim" class="kutu">
+      <h2>İletişim</h2>
+      <p>E-posta: <a href="mailto:yumukbartu@gmail.com">yumukbartu@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <p>© 2026 Bartu Yumuk. Tüm hakları saklıdır.</p>
+  </footer>
 </body>
 </html>

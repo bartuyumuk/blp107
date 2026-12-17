@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Söğüt Hava Durumu</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Kendi CSS dosyamız -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div style="background-color: #eeeeee; padding: 10px 20px; border-bottom: 1px solid #cccccc;">
+    <a href="../index.html" style="color: #222222; text-decoration: none; font-weight: bold;">
+        ← Ana Sayfa
+    </a>
+</div>
+    <!-- YATAY MENÜ -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🌤 SÖĞÜT HAVA</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#anasayfa">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hava">Hava Durumu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tahmin">5 Günlük Tahmin</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hakkimizda">Hakkımızda</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ANA SAYFA -->
+    <section class="hero" id="anasayfa">
+        <div class="container text-center">
+            <h1>Söğüt'te Hava Nasıl?</h1>
+            <p>Bilecik Söğüt için hava durumu ve günlük tahminler</p>
+            <a href="#hava" class="btn btn-light mt-3">Hava Durumunu Gör</a>
+        </div>
+    </section>
+
+    <!-- GÜNCEL HAVA DURUMU -->
+    <section class="container my-5" id="hava">
+        <h2 class="text-center mb-4">📍 Söğüt Güncel Hava Durumu</h2>
+
+        <div class="weather-box text-center">
+            <h3>Çarşamba, 25 Kasım 2026</h3>
+            <div class="weather-icon">☀️</div>
+            <h1>7°C</h1>
+            <h4>Açık Hava</h4>
+            <p>Söğüt / Bilecik</p>
+        </div>
+
+        <div class="row mt-4 g-3">
+
+            <div class="col-md-3 col-6">
+                <div class="info-card">
+                    <h5>💧 Nem</h5>
+                    <h3>%78</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="info-card">
+                    <h5>💨 Rüzgar</h5>
+                    <h3>7 km/s</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="info-card">
+                    <h5>🌡️ En Yüksek</h5>
+                    <h3>7°C</h3>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="info-card">
+                    <h5>❄️ En Düşük</h5>
+                    <h3>-1°C</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5 GÜNLÜK TAHMİN -->
+    <section class="forecast-section py-5" id="tahmin">
+        <div class="container">
+            <h2 class="text-center mb-4">📅 5 Günlük Hava Tahmini</h2>
+
+            <div class="row g-3 text-center">
+
+                <div class="col-md">
+                    <div class="forecast-card">
+                        <h5>Çarşamba</h5>
+                        <span>☀️</span>
+                        <h4>7°C</h4>
+                        <p>-1°C</p>
+                    </div>
+                </div>
+
+                <div class="col-md">
+                    <div class="forecast-card">
+                        <h5>Perşembe</h5>
+                        <span>⛅</span>
+                        <h4>12°C</h4>
+                        <p>0°C</p>
+                    </div>
+                </div>
+
+                <div class="col-md">
+                    <div class="forecast-card">
+                        <h5>Cuma</h5>
+                        <span>🌤️</span>
+                        <h4>15°C</h4>
+                        <p>2°C</p>
+                    </div>
+                </div>
+
+                <div class="col-md">
+                    <div class="forecast-card">
+                        <h5>Cumartesi</h5>
+                        <span>☁️</span>
+                        <h4>15°C</h4>
+                        <p>5°C</p>
+                    </div>
+                </div>
+
+                <div class="col-md">
+                    <div class="forecast-card">
+                        <h5>Pazar</h5>
+                        <span>☁️</span>
+                        <h4>11°C</h4>
+                        <p>4°C</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HAKKIMIZDA -->
+    <section class="container text-center my-5" id="hakkimizda">
+        <h2>Hakkımızda</h2>
+        <p>
+            Söğüt Hava Durumu sitesi, Bilecik'in Söğüt ilçesine
+            ait hava durumu bilgilerini ve günlük tahminleri
+            ziyaretçilere sunmak amacıyla hazırlanmıştır.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Söğüt Hava Durumu | Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

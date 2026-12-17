@@ -1,0 +1,150 @@
+
+/* GENEL AYARLAR */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f6fa;
+    color: #333;
+}
+
+/* YATAY MENÜ */
+.navbar {
+    background-color: #123b61;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 23px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #80d8ff !important;
+}
+
+/* ANA GÖRSEL ALAN */
+.hero {
+    background: linear-gradient(120deg, #145da0, #36a1cf);
+    color: white;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* GÜNCEL HAVA DURUMU */
+.weather-box {
+    background: linear-gradient(135deg, #2980b9, #6dd5fa);
+    color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #0002;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px;
+}
+
+.weather-box h1 {
+    font-size: 65px;
+    font-weight: bold;
+}
+
+/* BİLGİ KARTLARI */
+.info-card {
+    background-color: white;
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #0001;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card h3 {
+    color: #1674ad;
+    font-weight: bold;
+}
+
+/* 5 GÜNLÜK TAHMİN */
+.forecast-section {
+    background-color: #e2edf5;
+}
+
+.forecast-card {
+    background-color: white;
+    padding: 25px 10px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #0001;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-5px);
+}
+
+.forecast-card span {
+    font-size: 40px;
+    display: block;
+    margin: 15px;
+}
+
+.forecast-card h4 {
+    color: #1674ad;
+    font-weight: bold;
+}
+
+/* HAKKIMIZDA */
+#hakkimizda {
+    padding: 30px 0;
+}
+
+#hakkimizda p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+/* ALT BİLGİ */
+footer {
+    background-color: #123b61;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* MOBİL UYUMLULUK */
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .weather-box h1 {
+        font-size: 50px;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+}

@@ -1,0 +1,200 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf2f4;
+    color: #263445;
+}
+
+/* ÜST ALAN */
+header {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* MENÜ */
+nav {
+    background-color: #176b57;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f5d76e;
+}
+
+/* ANA ALAN */
+.container {
+    width: 95%;
+    max-width: 1250px;
+    margin: 30px auto;
+}
+
+/* TANITIM */
+.tanitim {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.tanitim h2 {
+    color: #176b57;
+    margin-bottom: 12px;
+}
+
+/* TURNUVA BİLGİLERİ */
+.bilgiler {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.bilgi-kart {
+    background-color: #176b57;
+    color: white;
+    flex: 1;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.bilgi-kart h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* BAŞLIKLAR */
+.baslik {
+    text-align: center;
+    color: #102a43;
+    margin-bottom: 25px;
+}
+
+/* DİKEY GRUP SÜTUNLARI */
+.gruplar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+/* GRUP KARTLARI */
+.grup {
+    background-color: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.grup h2 {
+    background-color: #176b57;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    border-radius: 7px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* ÜLKELER */
+.ulke {
+    background-color: #edf2f4;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    text-align: center;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ulke:hover {
+    background-color: #d5e9e1;
+    transform: translateX(4px);
+}
+
+/* EV SAHİBİ ÜLKELER */
+.evsahipleri {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.ev {
+    flex: 1;
+    background-color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.ev h2 {
+    color: #176b57;
+    margin-bottom: 10px;
+}
+
+.ev p {
+    color: #526477;
+}
+
+/* ALT ALAN */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* TABLET */
+@media (max-width: 950px) {
+    .gruplar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* TELEFON */
+@media (max-width: 600px) {
+    .gruplar {
+        grid-template-columns: 1fr;
+    }
+
+    .bilgiler {
+        flex-direction: column;
+    }
+
+    .evsahipleri {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}

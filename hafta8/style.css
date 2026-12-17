@@ -1,2 +1,20 @@
 html { scroll-behavior: smooth; } 
 section { scroll-margin-top: 70px; }
+.top-bar {
+  height: 40px;
+  z-index: 1040;
+}
+
+.navbar.fixed-top {
+  top: 40px;
+  z-index: 1030;
+}
+
+body {
+  padding-top: 96px;
+}
+
+section[id],
+header[id] {
+  scroll-margin-top: 96px;
+}
